@@ -114,3 +114,7 @@ Once both are live, update `CLIENT_URL` on Render (backend) to match your final 
 - Passwords are hashed with bcrypt before storage; plaintext passwords are never saved.
 - All task routes are scoped to the logged-in user (`req.userId`), so users can only see/edit their own tasks.
 - Input validation is enforced both client-side (required fields) and server-side (required fields, unique email, min 6-char password).
+LIVE:https://task-manager-app-blond-mu.vercel.app
+<img width="1918" height="862" alt="image" src="https://github.com/user-attachments/assets/e0a74391-d89d-4d9b-bd08-fbb48efb7119" />
+
+- 
